@@ -1,0 +1,8 @@
+langchain
+chromadb
+sentence-transformers
+torch
+transformers
+ollama
+faiss-cpu
+
